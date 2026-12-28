@@ -1,0 +1,8 @@
+SITE CORPMAIS - VERSAO LOCAL
+
+Abra index.html no navegador ou abra esta pasta no VS Code.
+Edite textos nos arquivos index.html de cada pasta.
+Edite cores e estilos em css/estilo.css.
+Coloque imagens em imagens/.
+Os links de WhatsApp/Instagram e marcas representadas ainda precisam ser preenchidos.
+Revise datas, cargos e demais informacoes herdadas do arquivo original antes de publicar.
